@@ -1,0 +1,22 @@
+.env
+# Environment variables
+.env
+.env.*
+!.env.sample
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Build outputs
+coverage/
+build/
+dist/
+
+# Backup archives
+*.zip
